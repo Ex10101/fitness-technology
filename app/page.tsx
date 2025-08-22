@@ -87,7 +87,7 @@ export default function HomePage() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
-        className="relative py-20 overflow-hidden"
+        className="relative pt-12 md:pt-20 pb-20 overflow-hidden"
       >
         <motion.div 
           initial={{ opacity: 0 }}
@@ -232,7 +232,7 @@ export default function HomePage() {
               {
                 title: "Персональный тренер",
                 duration: "3 месяца",
-                price: "45,000 ₽",
+                price: "45 000 ₽",
                 features: [
                   "Анатомия и физиология",
                   "Составление программ",
@@ -243,7 +243,7 @@ export default function HomePage() {
               {
                 title: "Групповые программы",
                 duration: "2 месяца",
-                price: "35,000 ₽",
+                price: "35 000 ₽",
                 features: [
                   "Методика групповых занятий",
                   "Музыкальное сопровождение",
@@ -254,7 +254,7 @@ export default function HomePage() {
               {
                 title: "Реабилитация и ЛФК",
                 duration: "4 месяца",
-                price: "55,000 ₽",
+                price: "55 000 ₽",
                 features: ["Медицинские основы", "Работа с травмами", "Восстановительные программы", "Сертификация"],
               },
             ].map((course, index) => (
